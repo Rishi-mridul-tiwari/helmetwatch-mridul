@@ -1,1 +1,2 @@
 # Helmet Watch Winter Project 
+HelmetWatch is a simple, low-cost system that looks at road or traffic video and finds motorcycle riders who are not wearing a helmet. A computer vision model (YOLO) spots each rider, tracks them from frame to frame so one rider is counted only once, and saves the result with a timestamp in a report (CSV) and annotated video. It is a footage-review aid for road safety teams. It only says "possible no-helmet", it does not issue fines and it does not read number plates.
